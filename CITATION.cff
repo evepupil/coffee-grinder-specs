@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this dataset, please cite it as below. Data from Grinder Wiki (https://grinderwiki.com).
+type: dataset
+title: Coffee Grinder Specs and Sources
+abstract: Specifications of coffee grinders from many brands (burr size, adjustment, speed, dimensions,
+  weight, power, list price), with a second file that records the manufacturer page, source type and check
+  date behind every value. Values come from the manufacturers' public pages. An empty cell means the manufacturer
+  does not state the value or the sources disagree; the not_published and disputed columns say which.
+authors:
+- name: Grinder Wiki
+  website: https://grinderwiki.com/
+url: https://grinderwiki.com/
+date-released: '2026-12-14'
+keywords:
+- coffee grinder
+- grinder specs
+- burr grinder
+- espresso
+- coffee
+- open data
+- specifications
+repository: https://github.com/evepupil/coffee-grinder-specs
+license: CC-BY-4.0
